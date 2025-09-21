@@ -1,0 +1,21 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://mindfulbook.store/sitemap.xml
+
+# SEO optimized for book searches
+# This site contains: Atomic Habits, Think and Grow Rich, Psychology of Money
+# Author: MK Shaon | Location: Bangladesh | Payment: bKash, COD
